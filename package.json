@@ -1,0 +1,12 @@
+{
+  "name": "lesson-teacher",
+  "version": "1.0.0",
+  "description": "Lesson Teacher — Your Personal Tutor. Built by Tech Bros Africa.",
+  "private": true,
+  "scripts": {
+    "dev": "vercel dev"
+  },
+  "devDependencies": {
+    "vercel": "^33.0.0"
+  }
+}
